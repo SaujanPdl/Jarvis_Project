@@ -5,9 +5,9 @@
   <h1>🎙️ Jarvis AI Assistant</h1>
 
   <p>
-    <img src="[https://img.shields.io/badge/Python-3.12.3-blue?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.12.3-blue?style=for-the-badge&logo=python&logoColor=white)" alt="python" />
-    <img src="[https://img.shields.io/badge/Status-Active-success?style=for-the-badge](https://img.shields.io/badge/Status-Active-success?style=for-the-badge)" alt="status" />
-    <img src="[https://img.shields.io/badge/License-Educational-orange?style=for-the-badge](https://img.shields.io/badge/License-Educational-orange?style=for-the-badge)" alt="license" />
+    <img src="https://img.shields.io/badge/Python-3.12.3-blue?style=for-the-badge&logo=python&logoColor=white(https://img.shields.io/badge/Python-3.12.3-blue?style=for-the-badge&logo=python&logoColor=white)" alt="python" />
+    <img src="https://img.shields.io/badge/Status-Active-success?style=for-the-badge(https://img.shields.io/badge/Status-Active-success?style=for-the-badge)" alt="status" />
+    <img src="https://img.shields.io/badge/License-Educational-orange?style=for-the-badge(https://img.shields.io/badge/License-Educational-orange?style=for-the-badge)" alt="license" />
   </p>
 
   <p align="center">
